@@ -1,5 +1,8 @@
 # WowLink
 
+> **Stream version.** This is [WowLink](https://github.com/Toastee0/wowlink) plus a stream wheel: spins become
+> in-game goals through Streamer.bot. Start with [streamerbot/README.md](streamerbot/README.md).
+
 **Talk your World of Warcraft progress over with ChatGPT, Claude or any AI, and get one clear goal in your quest tracker.**
 
 WowLink is an addon. Click **[copy]** in game and paste the report into your AI chat: your
