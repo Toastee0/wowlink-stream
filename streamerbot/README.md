@@ -10,8 +10,8 @@ Do all of this on the PC that plays WoW.
 ## 1. The addon
 
 1. Install Python 3.9 or newer, then download or clone this repo.
-2. In the repo folder run `python tools/wl.py setup`. If you have the CurseForge version of WowLink,
-   remove it first so there's only one copy.
+2. In the repo folder run `python tools/wl.py setup`. If you have WowLink from CurseForge (1.4.0 or newer),
+   keep it: setup uses that copy.
 3. Log in to each character the wheel can pick and type `/wl sync` once.
 
 ## 2. The bridge
